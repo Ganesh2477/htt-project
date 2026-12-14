@@ -1,0 +1,37 @@
+# Environments
+.env
+*.env.local
+backend/.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+backend/venv/
+backend/.venv/
+backend/ml/artifacts/*.joblib
+!backend/ml/artifacts/.gitkeep
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+
+# SQLite local fallback database
+*.db
+backend/*.db
+
+# Generated Reports
+reports/*.pdf
+!reports/.gitkeep
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
